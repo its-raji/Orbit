@@ -1,0 +1,12 @@
+{
+  "name": "Orbit",
+  "short_name": "Orbit",
+  "description": "Plan your day. Spin your down-time.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F1EBFB",
+  "theme_color": "#F1EBFB",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
